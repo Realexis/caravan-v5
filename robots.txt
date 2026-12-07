@@ -1,0 +1,4 @@
+# Caravan Configurator is an unlisted website: please do not list it in search results.
+# (The page also carries <meta name="robots" content="noindex, nofollow">.)
+User-agent: *
+Disallow: /
